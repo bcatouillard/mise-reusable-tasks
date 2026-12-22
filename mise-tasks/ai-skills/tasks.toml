@@ -1,7 +1,7 @@
 ["skill:install"]
 alias = "skills:install"
 description = "Install new skill using GH CLI"
-run = "gh skill install --scope=project --agent=codex --dir=.github/skills"
+run = "gh skill install --dir=.github/skills"
 
 ["skill:update"]
 alias = "skills:update"
