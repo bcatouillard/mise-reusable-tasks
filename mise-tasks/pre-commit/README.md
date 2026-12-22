@@ -10,5 +10,5 @@ Install the project's pre-commit hooks and run configured hooks across all files
 
 | Name                | Description               | Alias                |
 | ------------------- | ------------------------- | -------------------- |
-| `precommit-install` | Install pre-commits hooks | `pre-commit:install` |
-| `precommit-run`     | Run pre-commits           | `pre-commit:run`     |
+| `precommit-install` | Install pre-commits hooks | `pre-commit-install` |
+| `precommit-run`     | Run pre-commits           | `pre-commit-run`     |
